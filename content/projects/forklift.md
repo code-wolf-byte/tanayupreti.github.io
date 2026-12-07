@@ -16,5 +16,6 @@ of Forkman, rebuilt around single sign-on.
 - Salesforce sync to keep role assignments matched to enrollment data
 - A Discord ticketing system with categories, transcripts and attachments
 - Server analytics: messages, voice sessions, forum activity and event attendance
-- A Q&A bot that answers questions from an AWS Bedrock (Claude) knowledge base
+- A Q&A bot that answers students' questions in a Discord forum, first from an AWS Bedrock (Claude) knowledge base, moved to ASU's CreateAI API in October 2026
 - Scheduled jobs for SFTP uploads and Google Sheets sync
+- Modular routes/services/clients layers, Docker Compose deployment, a pytest suite of 174 tests and GitHub Actions image builds; the React front end uses ASU's Unity design system
