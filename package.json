@@ -25,5 +25,8 @@
     "@xterm/xterm": "^6.0.0",
     "interactjs": "^1.10.27",
     "js-yaml": "^4.1.0"
+  },
+  "engines": {
+    "node": "26.x"
   }
 }
